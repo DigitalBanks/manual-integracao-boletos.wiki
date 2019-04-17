@@ -1,0 +1,1 @@
+Você pode abrir uma `issue` diretamente neste repositório, desde que já tenha uma conta corrente ativa em qualquer arranjo integrante da rede `Digital Banks`, pois você precisará de um token de emissão de boletos para executar seus `request` para o servidor.
